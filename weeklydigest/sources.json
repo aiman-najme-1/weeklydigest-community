@@ -1,0 +1,74 @@
+[
+  {
+    "language": "en",
+    "category": "science",
+    "name": "NASA",
+    "url": "https://www.nasa.gov/feed/"
+  },
+  {
+    "language": "en",
+    "category": "technology",
+    "name": "BBC Technology",
+    "url": "https://feeds.bbci.co.uk/news/technology/rss.xml"
+  },
+  {
+    "language": "en",
+    "category": "economy",
+    "name": "BBC Business",
+    "url": "https://feeds.bbci.co.uk/news/business/rss.xml"
+  },
+  {
+    "language": "en",
+    "category": "sports",
+    "name": "BBC Sport",
+    "url": "https://feeds.bbci.co.uk/sport/rss.xml?edition=uk"
+  },
+  {
+    "language": "ru",
+    "category": "sports",
+    "name": "Sports.ru",
+    "url": "https://www.sports.ru/rss/all_news.xml"
+  },
+  {
+    "language": "ru",
+    "category": "science",
+    "name": "N + 1",
+    "url": "https://nplus1.ru/rss"
+  },
+  {
+    "language": "ru",
+    "category": "technology",
+    "name": "Хабр",
+    "url": "https://habr.com/ru/rss/news/?fl=ru"
+  },
+  {
+    "language": "ru",
+    "category": "economy",
+    "name": "Ведомости",
+    "url": "https://www.vedomosti.ru/rss/rubric/economics"
+  },
+  {
+    "language": "ar",
+    "category": "sports",
+    "name": "هسبريس رياضة",
+    "url": "https://www.hespress.com/sport/feed"
+  },
+  {
+    "language": "ar",
+    "category": "economy",
+    "name": "هسبريس اقتصاد",
+    "url": "https://www.hespress.com/economie/feed"
+  },
+  {
+    "language": "ar",
+    "category": "technology",
+    "name": "البوابة التقنية",
+    "url": "https://aitnews.com/feed/"
+  },
+  {
+    "language": "ar",
+    "category": "science",
+    "name": "أخبار العلوم · Google News",
+    "url": "https://news.google.com/rss/search?q=%D8%B9%D9%84%D9%88%D9%85+%D8%A7%D9%84%D9%81%D8%B6%D8%A7%D8%A1+when:7d&hl=ar&gl=EG&ceid=EG:ar"
+  }
+]
