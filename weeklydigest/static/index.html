@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>WeeklyDigest</title>
+  <link rel="icon" href="/static/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/reader.css">
+  <script type="module" src="/static/reader.js"></script>
+</head>
+<body>
+  <a class="skip" href="#stories" data-t="skip">Skip to stories</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="/" dir="ltr"><img width="38" height="38" src="/static/logo.svg" alt="">WeeklyDigest</a>
+      <nav aria-label="WeeklyDigest">
+        <button id="week" data-i="home" data-t="week" aria-pressed="true"></button>
+        <button id="saved" data-i="bookmark" data-t="saved" aria-pressed="false"></button>
+        <button id="sources" data-i="rss" data-t="sources"></button>
+      </nav>
+      <div class="actions">
+        <label class="locale"><span data-i="globe"></span>
+          <select id="lang" aria-label="Language · اللغة · Язык">
+            <option lang="en" value="en">English</option>
+            <option lang="ar" value="ar">العربية</option>
+            <option lang="ru" value="ru">Русский</option>
+          </select>
+        </label>
+        <button id="theme" class="icon"></button>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="intro">
+      <div>
+        <div class="date"><span class="dot"></span><span id="dates"></span></div>
+        <h1 id="heading"></h1>
+      </div>
+      <div class="tools">
+        <button id="refresh" class="icon" data-i="refresh" hidden></button>
+        <button id="export" data-t="export" data-i="export" class="outline" disabled></button>
+        <button id="switch" class="primary"></button>
+      </div>
+    </section>
+    <div class="notice">
+      <span class="badge" id="mode"></span><span id="status" role="status"></span>
+    </div>
+    <div id="warning" role="alert" hidden></div>
+    <div class="filters">
+      <div id="topics" role="group"></div>
+      <label class="search"><span data-i="search"></span><input id="query" type="search" maxlength="160" autocomplete="off"></label>
+    </div>
+    <section id="stories" tabindex="-1" aria-live="polite">
+      <noscript>WeeklyDigest requires JavaScript. يتطلب القارئ تشغيل جافاسكربت. Включите JavaScript.</noscript>
+    </section>
+    <div class="more"><button id="more" class="outline" data-t="more" hidden></button></div>
+    <footer><span dir="ltr">WeeklyDigest · Community</span><button id="help" data-i="help" data-t="help"></button></footer>
+  </main>
+  <dialog id="panel" aria-labelledby="modalHeading">
+    <div class="dialogBar"><span class="brand" dir="ltr"><img width="28" height="28" src="/static/logo.svg" alt="">WeeklyDigest</span>
+      <button class="icon" id="close" data-i="close" autofocus></button>
+    </div>
+    <div id="content"></div>
+  </dialog>
+  <div id="toast" role="status" hidden></div>
+</body>
+</html>
