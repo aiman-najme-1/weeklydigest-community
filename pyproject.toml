@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=78"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "weeklydigest-community"
+version = "0.1.0"
+description = "A local seven-day RSS and Atom reader in English, Arabic and Russian"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Aiman Najme" }]
+dependencies = [
+  "defusedxml>=0.7.1,<1",
+  "fastapi>=0.170,<1",
+  "uvicorn>=0.35,<1",
+]
+
+[project.optional-dependencies]
+dev = ["httpx2>=2,<3", "pytest>=8.4,<10", "ruff>=0.14,<1", "build>=1.2,<2"]
+
+[project.urls]
+Repository = "https://github.com/aiman-najme-1/weeklydigest-community"
+Issues = "https://github.com/aiman-najme-1/weeklydigest-community/issues"
+
+[project.scripts]
+weeklydigest = "weeklydigest.__main__:main"
+
+[tool.setuptools]
+packages = ["weeklydigest", "weeklydigest.static"]
+
+[tool.setuptools.package-data]
+weeklydigest = ["sources.json"]
+"weeklydigest.static" = ["*.js", "*.css", "*.html", "*.svg"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+extend-exclude = [".venv*", "dist", "build"]
+line-length = 100
+target-version = "py311"
